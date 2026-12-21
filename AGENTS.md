@@ -2,14 +2,14 @@
 
 These projects use a 10 W Elegoo Phecda with a GRBL controller. Start with the [project index](README.md) and the relevant build guide. Inspect the matching `.lbrn2` file before editing. Check the stock, hardware and revision. Older files include experiments and settings that failed on wood.
 
-| Task | Guide | What to check |
-| --- | --- | --- |
-| Machine setup and material settings | [Machine notes](NOTES.md) and [calibration](Calibration/README.md) | Match the stock and pass count to the recorded result. |
-| Photo engraving | [Photo guide](<Photo Engraving.md>) | Check the crop, pixel spacing, image mode and orientation. |
-| Triptych | [Panels and bases](Triptych/README.md) | Keep the foot clear. Match both base halves and both panel positions. |
-| Oʻahu coasters | [Version guide](Oahu/README.md) | Keep each set’s pins, holes, sheets and assembly instructions together. |
-| Signs | [Sign templates](Signs/README.md) | Check the slot comparison for extra cuts on C00. |
-| Waypoint | [Badge versions](Waypoint/README.md) | Match the artwork, stand slot and engraving speed to the revision. |
+| Task                                | Guide                                                              | What to check                                                           |
+| ----------------------------------- | ------------------------------------------------------------------ | ----------------------------------------------------------------------- |
+| Machine setup and material settings | [Machine notes](NOTES.md) and [calibration](Calibration/README.md) | Match the stock and pass count to the recorded result.                  |
+| Photo engraving                     | [Photo guide](<Photo Engraving.md>)                                | Check the crop, pixel spacing, image mode and orientation.              |
+| Triptych                            | [Panels and bases](Triptych/README.md)                             | Keep the foot clear. Match both base halves and both panel positions.   |
+| Oʻahu coasters                      | [Version guide](Oahu/README.md)                                    | Keep each set’s pins, holes, sheets and assembly instructions together. |
+| Signs                               | [Sign templates](Signs/README.md)                                  | Check the slot comparison for extra cuts on C00.                        |
+| Waypoint                            | [Badge versions](Waypoint/README.md)                               | Match the artwork, stand slot and engraving speed to the revision.      |
 
 ## Protect private artwork
 
@@ -40,6 +40,7 @@ Preserve the intended dimensions, fit, strength, and finish of each part. Within
 
 ## Verify the result
 
+- **Image limit.** Reaching 50 images in one API conversation makes it permanently unusable. Reserve images for visual checks. Combine related previews into one contact sheet and leave room for user uploads.
 - Parse edited XML. Apply transforms before checking dimensions, sheet bounds, margins, closed outlines, duplicate cuts and mating features. Allow room for engraving overscan.
 - Check the rendered orientation against a recognizable feature. If a preview exports cut files, compare its output with the saved geometry and settings.
 - For machine setup, check focus and frame the job on the actual sheet. Follow the ventilation, eye protection and supervision guidance in [Safety habits](NOTES.md#safety-habits).

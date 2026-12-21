@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LightBurnProject AppVersion="2.2.01" DeviceName="Elegoo" FormatVersion="1" MaterialHeight="0" MirrorX="False" MirrorY="False" AskForSendName="True" CurrentPage="0" Page0Name="Square sign - blank">
+    <UIPrefs>
+        <Optimize_ByLayer Value="0" />
+        <Optimize_ByGroup Value="-1" />
+        <Optimize_ByPriority Value="1" />
+        <Optimize_WhichDirection Value="0" />
+        <Optimize_InnerToOuter Value="1" />
+        <Optimize_ByDirection Value="0" />
+        <Optimize_ReduceTravel Value="1" />
+        <Optimize_HideBacklash Value="0" />
+        <Optimize_ReduceDirChanges Value="0" />
+        <Optimize_ChooseCorners Value="0" />
+        <Optimize_AllowReverse Value="1" />
+        <Optimize_RemoveOverlaps Value="0" />
+        <Optimize_OptimalEntryPoint Value="0" />
+        <Optimize_OverlapDist Value="0.025" />
+    </UIPrefs>
+    <CutSetting type="Cut">
+        <index Value="0" />
+        <name Value="C00" />
+        <maxPower Value="100" />
+        <maxPower2 Value="20" />
+        <speed Value="6.66667" />
+        <numPasses Value="3" />
+        <fgPathAlgorithm Value="CutGantry" />
+        <priority Value="1" />
+        <tabCount Value="1" />
+        <tabCountMax Value="1" />
+    </CutSetting>
+    <Shape Type="Rect" CutIndex="0" W="50" H="50" Cr="3">
+        <XForm>1 0 0 1 27.228142 26.716303</XForm>
+    </Shape>
+</LightBurnProject>
