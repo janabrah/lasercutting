@@ -1,0 +1,87 @@
+# Local originals, recovery jobs and machine-specific settings
+[Pp]rivate/
+work/
+AGENTS.local.md
+.DS_Store
+._*
+.env
+.env.*
+.aws/
+*.tmp
+*.bak
+*~
+
+# Photos can also be embedded in projects, previews and machine instructions.
+# Review new files of these types before adding an exact !/path below.
+*.[Ll][Bb][Rr][Nn]*
+*.[Hh][Tt][Mm]*
+*.[Jj][Pp][Gg]
+*.[Jj][Pp][Ee][Gg]
+*.[Pp][Nn][Gg]
+*.[Hh][Ee][Ii][Cc]
+*.[Hh][Ee][Ii][Ff]
+*.[Ww][Ee][Bb][Pp]
+*.[Tt][Ii][Ff]*
+*.[Gg][Ii][Ff]
+*.[Bb][Mm][Pp]
+*.[Aa][Vv][Ii][Ff]
+*.[Ss][Vv][Gg]*
+*.[Pp][Dd][Ff]
+*.[Gg][Cc]
+*.[Gg][Cc][Oo][Dd][Ee]
+*.[Nn][Cc]
+
+# Include calibration and signs
+!/Calibration/24 mm Circle Fit Test.lbrn2
+!/Calibration/Four 24 mm Circles in 30 mm Squares.lbrn2
+!/Calibration/Four Inside Corners and Four Circle Tiles.lbrn2
+!/Calibration/Four Inside Corners and Four Circle Tiles - Layout.png
+!/Signs/Sign and base - blank.lbrn2
+!/Signs/Square sign - blank.lbrn2
+!/Signs/Sign Base X65 Y43.lbrn2
+!/Signs/Sign Slot Fit Test.lbrn2
+!/Signs/slot.gc
+
+# Include some of oahu
+!/Oahu/Square/Oahu - Interactive Preview.html
+!/Oahu/Square/Oahu - Pin Fit Test.lbrn2
+!/Oahu/Square/Oahu - Wedding Coasters.lbrn2
+!/Oahu/3 mm/00 - Pin Test.lbrn2
+!/Oahu/3 mm/01 - Base and Ridges.lbrn2
+!/Oahu/3 mm/02 - Coast and 25 m.lbrn2
+!/Oahu/3 mm/03 - 50 m 75 m and Cap.lbrn2
+!/Oahu/3 mm/Oahu - Island Preview.html
+!/Oahu/3 mm/Oahu - Stack and Parts.jpg
+!/Oahu/4 mm/A2 - 25 m and all cap pieces.lbrn2
+!/Oahu/4 mm/A2 - Assembly.html
+!/Oahu/4 mm/A2 - Assembly.png
+!/Oahu/4 mm/B - 50 m, 75 m and engraved base.lbrn2
+!/Oahu/4 mm/Remaining cuts.png
+!/Oahu/4 mm/Alternates/A - 25 m replacement, cap, ridges and plain base.lbrn2
+!/Oahu/4 mm/240 mm per min/00 - Direction check.lbrn2
+!/Oahu/4 mm/240 mm per min/01 - Sea level and 25 m above tests.lbrn2
+!/Oahu/4 mm/240 mm per min/02 - 50 m 75 m and cap.lbrn2
+!/Oahu/4 mm/240 mm per min/03 - Base and ridges.lbrn2
+!/Oahu/Dowel trials/00 - 4 mm Wood Dowel Fit Test.lbrn2
+!/Oahu/Dowel trials/00b - Dowel Test - 4 mm ply - 240 mm per second.lbrn2
+!/Oahu/Dowel trials/00c - Dowel Test - 4 mm ply - 240 mm per minute.lbrn2
+!/Oahu/Dowel trials/02 - Coast and 25 m - 3.90 mm above test.lbrn2
+
+# Include triptych hardware and blank panels
+!/Triptych/Assembly.html
+!/Triptych/Side panel - blank.lbrn2
+!/Triptych/Center panel - blank.lbrn2
+!/Triptych/Bases/00 - Slot gauge - 20 x 90 mm.lbrn2
+!/Triptych/Bases/01 - Slot gauge - 3.40 to 2.70 mm - 20 x 110 mm.lbrn2
+!/Triptych/Bases/Left base - 265 x 105 mm - 2.80 mm slots.lbrn2
+!/Triptych/Bases/Right base - 265 x 105 mm - 2.80 mm slots.lbrn2
+!/Triptych/Bases/Left base - 265 x 105 mm - 3.90 mm slots.lbrn2
+!/Triptych/Bases/Right base - 265 x 105 mm - 3.90 mm slots.lbrn2
+
+# Include waypoint
+!/Waypoint/Island detail.html
+!/Waypoint/Waypoint Badge and Stand - Preview.png
+!/Waypoint/Waypoint Badge and Stand.lbrn2
+!/Waypoint/Waypoint Full Badge and Stand v2.lbrn2
+!/Waypoint/Waypoint Full Badge and Stand v3.lbrn2
+!/Waypoint/Waypoint Map Detail Test.lbrn2
