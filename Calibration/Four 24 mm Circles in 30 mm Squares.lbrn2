@@ -1,0 +1,80 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LightBurnProject AppVersion="2.2.01" DeviceName="" FormatVersion="1" MaterialHeight="0" MirrorX="False" MirrorY="False" AskForSendName="True" CurrentPage="0" Page0Name="Page 1">
+    <UIPrefs>
+        <Optimize_ByLayer Value="0" />
+        <Optimize_ByGroup Value="-1" />
+        <Optimize_ByPriority Value="1" />
+        <Optimize_WhichDirection Value="0" />
+        <Optimize_InnerToOuter Value="1" />
+        <Optimize_ByDirection Value="0" />
+        <Optimize_ReduceTravel Value="1" />
+        <Optimize_HideBacklash Value="0" />
+        <Optimize_ReduceDirChanges Value="0" />
+        <Optimize_ChooseCorners Value="0" />
+        <Optimize_AllowReverse Value="1" />
+        <Optimize_RemoveOverlaps Value="0" />
+        <Optimize_OptimalEntryPoint Value="0" />
+        <Optimize_OverlapDist Value="0.025" />
+    </UIPrefs>
+    <CutSetting type="Cut">
+        <index Value="0" />
+        <name Value="24 mm circles" />
+        <maxPower Value="100" />
+        <maxPower2 Value="20" />
+        <speed Value="6.66666667" />
+        <numPasses Value="1" />
+        <fgPathAlgorithm Value="CutGantry" />
+        <priority Value="0" />
+        <tabCount Value="1" />
+        <tabCountMax Value="1" />
+    </CutSetting>
+    <CutSetting type="Cut">
+        <index Value="1" />
+        <name Value="Shared edges" />
+        <maxPower Value="100" />
+        <maxPower2 Value="20" />
+        <speed Value="6.66666667" />
+        <numPasses Value="1" />
+        <fgPathAlgorithm Value="CutGantry" />
+        <priority Value="1" />
+        <tabCount Value="1" />
+        <tabCountMax Value="1" />
+    </CutSetting>
+    <CutSetting type="Cut">
+        <index Value="2" />
+        <name Value="Outer square" />
+        <maxPower Value="100" />
+        <maxPower2 Value="20" />
+        <speed Value="6.66666667" />
+        <numPasses Value="1" />
+        <fgPathAlgorithm Value="CutGantry" />
+        <priority Value="2" />
+        <tabCount Value="1" />
+        <tabCountMax Value="1" />
+    </CutSetting>
+    <Shape Type="Ellipse" CutIndex="0" Rx="12" Ry="12">
+        <XForm>1 0 0 1 15 15</XForm>
+    </Shape>
+    <Shape Type="Ellipse" CutIndex="0" Rx="12" Ry="12">
+        <XForm>1 0 0 1 45 15</XForm>
+    </Shape>
+    <Shape Type="Ellipse" CutIndex="0" Rx="12" Ry="12">
+        <XForm>1 0 0 1 15 45</XForm>
+    </Shape>
+    <Shape Type="Ellipse" CutIndex="0" Rx="12" Ry="12">
+        <XForm>1 0 0 1 45 45</XForm>
+    </Shape>
+    <Shape Type="Path" CutIndex="1">
+        <XForm>1 0 0 1 30 30</XForm>
+        <VertList>V-30 0V30 0</VertList>
+        <PrimList>LineOpen</PrimList>
+    </Shape>
+    <Shape Type="Path" CutIndex="1">
+        <XForm>1 0 0 1 30 30</XForm>
+        <VertList>V0 -30V0 30</VertList>
+        <PrimList>LineOpen</PrimList>
+    </Shape>
+    <Shape Type="Rect" CutIndex="2" W="60" H="60" Cr="0">
+        <XForm>1 0 0 1 30 30</XForm>
+    </Shape>
+</LightBurnProject>

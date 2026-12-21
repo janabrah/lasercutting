@@ -1,0 +1,176 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LightBurnProject AppVersion="2.2.01" DeviceName="Elegoo" FormatVersion="1" MaterialHeight="0" MirrorX="False" MirrorY="False" AskForSendName="True" CurrentPage="0" Page0Name="Page 1">
+    <UIPrefs>
+        <Optimize_ByLayer Value="0" />
+        <Optimize_ByGroup Value="-1" />
+        <Optimize_ByPriority Value="1" />
+        <Optimize_WhichDirection Value="0" />
+        <Optimize_InnerToOuter Value="1" />
+        <Optimize_ByDirection Value="0" />
+        <Optimize_ReduceTravel Value="1" />
+        <Optimize_HideBacklash Value="0" />
+        <Optimize_ReduceDirChanges Value="0" />
+        <Optimize_ChooseCorners Value="0" />
+        <Optimize_AllowReverse Value="1" />
+        <Optimize_RemoveOverlaps Value="0" />
+        <Optimize_OptimalEntryPoint Value="0" />
+        <Optimize_OverlapDist Value="0.025" />
+    </UIPrefs>
+    <CutSetting type="Cut">
+        <index Value="0" />
+        <name Value="24 mm holes" />
+        <maxPower Value="100" />
+        <maxPower2 Value="20" />
+        <speed Value="6.66666667" />
+        <numPasses Value="1" />
+        <fgPathAlgorithm Value="CutGantry" />
+        <priority Value="0" />
+        <tabCount Value="1" />
+        <tabCountMax Value="1" />
+    </CutSetting>
+    <CutSetting type="Cut">
+        <index Value="1" />
+        <name Value="Tile dividers" />
+        <maxPower Value="100" />
+        <maxPower2 Value="20" />
+        <speed Value="6.66666667" />
+        <numPasses Value="1" />
+        <fgPathAlgorithm Value="CutGantry" />
+        <priority Value="1" />
+        <tabCount Value="1" />
+        <tabCountMax Value="1" />
+    </CutSetting>
+    <CutSetting type="Cut">
+        <index Value="2" />
+        <name Value="Tile outlines and shared L edge" />
+        <maxPower Value="100" />
+        <maxPower2 Value="20" />
+        <speed Value="6.66666667" />
+        <numPasses Value="1" />
+        <fgPathAlgorithm Value="CutGantry" />
+        <priority Value="2" />
+        <tabCount Value="1" />
+        <tabCountMax Value="1" />
+    </CutSetting>
+    <CutSetting type="Cut">
+        <index Value="6" />
+        <name Value="Inside corner reliefs - R1 mm" />
+        <maxPower Value="100" />
+        <maxPower2 Value="20" />
+        <speed Value="6.66666667" />
+        <numPasses Value="1" />
+        <fgPathAlgorithm Value="CutGantry" />
+        <priority Value="3" />
+        <tabCount Value="1" />
+        <tabCountMax Value="1" />
+    </CutSetting>
+    <CutSetting type="Cut">
+        <index Value="3" />
+        <name Value="Shared L-piece edges" />
+        <maxPower Value="100" />
+        <maxPower2 Value="20" />
+        <speed Value="6.66666667" />
+        <numPasses Value="1" />
+        <fgPathAlgorithm Value="CutGantry" />
+        <priority Value="4" />
+        <tabCount Value="1" />
+        <tabCountMax Value="1" />
+    </CutSetting>
+    <CutSetting type="Cut">
+        <index Value="4" />
+        <name Value="Center offcut" />
+        <maxPower Value="100" />
+        <maxPower2 Value="20" />
+        <speed Value="6.66666667" />
+        <numPasses Value="1" />
+        <fgPathAlgorithm Value="CutGantry" />
+        <priority Value="5" />
+        <tabCount Value="1" />
+        <tabCountMax Value="1" />
+    </CutSetting>
+    <CutSetting type="Cut">
+        <index Value="5" />
+        <name Value="Outside of L-pieces" />
+        <maxPower Value="100" />
+        <maxPower2 Value="20" />
+        <speed Value="6.66666667" />
+        <numPasses Value="1" />
+        <fgPathAlgorithm Value="CutGantry" />
+        <priority Value="6" />
+        <tabCount Value="1" />
+        <tabCountMax Value="1" />
+    </CutSetting>
+    <Shape Type="Ellipse" CutIndex="0" Rx="12" Ry="12">
+        <XForm>1 0 0 1 221 22</XForm>
+    </Shape>
+    <Shape Type="Ellipse" CutIndex="0" Rx="12" Ry="12">
+        <XForm>1 0 0 1 263 22</XForm>
+    </Shape>
+    <Shape Type="Ellipse" CutIndex="0" Rx="12" Ry="12">
+        <XForm>1 0 0 1 221 64</XForm>
+    </Shape>
+    <Shape Type="Ellipse" CutIndex="0" Rx="12" Ry="12">
+        <XForm>1 0 0 1 263 64</XForm>
+    </Shape>
+    <Shape Type="Path" CutIndex="1">
+        <XForm>1 0 0 1 242 43</XForm>
+        <VertList>V-42 0V42 0</VertList>
+        <PrimList>L0 1</PrimList>
+    </Shape>
+    <Shape Type="Path" CutIndex="1">
+        <XForm>1 0 0 1 242 43</XForm>
+        <VertList>V0 -42V0 42</VertList>
+        <PrimList>L0 1</PrimList>
+    </Shape>
+    <Shape Type="Rect" CutIndex="2" W="84" H="84" Cr="0">
+        <XForm>1 0 0 1 242 43</XForm>
+    </Shape>
+    <Shape Type="Path" CutIndex="6">
+        <XForm>1 0 0 1 85 95</XForm>
+        <VertList>V1 0c0x1c0y-0.5522847498V0 -1c0x-0.5522847498c0y-1c1x0.5522847498c1y-1V-1 0c0x-1c0y0.5522847498c1x-1c1y-0.5522847498V0 1c1x-0.5522847498c1y1</VertList>
+        <PrimList>B0 1B1 2B2 3</PrimList>
+    </Shape>
+    <Shape Type="Path" CutIndex="6">
+        <XForm>0 -1 1 0 75 255</XForm>
+        <VertList>V1 0c0x1c0y-0.5522847498V0 -1c0x-0.5522847498c0y-1c1x0.5522847498c1y-1V-1 0c0x-1c0y0.5522847498c1x-1c1y-0.5522847498V0 1c1x-0.5522847498c1y1</VertList>
+        <PrimList>B0 1B1 2B2 3</PrimList>
+    </Shape>
+    <Shape Type="Path" CutIndex="6">
+        <XForm>-1 0 0 -1 265 265</XForm>
+        <VertList>V1 0c0x1c0y-0.5522847498V0 -1c0x-0.5522847498c0y-1c1x0.5522847498c1y-1V-1 0c0x-1c0y0.5522847498c1x-1c1y-0.5522847498V0 1c1x-0.5522847498c1y1</VertList>
+        <PrimList>B0 1B1 2B2 3</PrimList>
+    </Shape>
+    <Shape Type="Path" CutIndex="6">
+        <XForm>0 1 -1 0 275 105</XForm>
+        <VertList>V1 0c0x1c0y-0.5522847498V0 -1c0x-0.5522847498c0y-1c1x0.5522847498c1y-1V-1 0c0x-1c0y0.5522847498c1x-1c1y-0.5522847498V0 1c1x-0.5522847498c1y1</VertList>
+        <PrimList>B0 1B1 2B2 3</PrimList>
+    </Shape>
+    <Shape Type="Path" CutIndex="3">
+        <XForm>1 0 0 1 65 85</XForm>
+        <VertList>V10 10V10 170V20 170</VertList>
+        <PrimList>L0 1L1 2</PrimList>
+    </Shape>
+    <Shape Type="Path" CutIndex="3">
+        <XForm>1 0 0 1 65 85</XForm>
+        <VertList>V10 180V200 180V200 170</VertList>
+        <PrimList>L0 1L1 2</PrimList>
+    </Shape>
+    <Shape Type="Path" CutIndex="3">
+        <XForm>1 0 0 1 65 85</XForm>
+        <VertList>V210 180V210 20V200 20</VertList>
+        <PrimList>L0 1L1 2</PrimList>
+    </Shape>
+    <Shape Type="Path" CutIndex="3">
+        <XForm>1 0 0 1 65 85</XForm>
+        <VertList>V210 10V20 10V20 20</VertList>
+        <PrimList>L0 1L1 2</PrimList>
+    </Shape>
+    <Shape Type="Rect" CutIndex="4" W="180" H="150" Cr="0">
+        <XForm>1 0 0 1 175 180</XForm>
+    </Shape>
+    <Shape Type="Path" CutIndex="5">
+        <XForm>1 0 0 1 65 85</XForm>
+        <VertList>V135 0V10 0V10 10V0 10V0 180V10 180V10 190V210 190V210 180V220 180V220 10V210 10V210 0</VertList>
+        <PrimList>L0 1L1 2L2 3L3 4L4 5L5 6L6 7L7 8L8 9L9 10L10 11L11 12</PrimList>
+    </Shape>
+</LightBurnProject>

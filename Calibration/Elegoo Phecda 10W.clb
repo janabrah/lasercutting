@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<LightBurnLibrary>
+    <Material name="Plywood">
+        <Entry Thickness="3.0000" Desc="Through cut">
+            <CutSetting type="Cut">
+                <index Value="0" />
+                <name Value="" />
+                <LinkPath Value="Plywood/3.0000/Through cut" />
+                <maxPower Value="100" />
+                <maxPower2 Value="20" />
+                <speed Value="6.66666667" />
+                <numPasses Value="1" />
+                <fgPathAlgorithm Value="CutGantry" />
+                <priority Value="0" />
+                <tabCount Value="1" />
+                <tabCountMax Value="1" />
+            </CutSetting>
+        </Entry>
+        <Entry Thickness="3.0000" Desc="Deep engraving">
+            <CutSetting type="Scan">
+                <index Value="0" />
+                <name Value="" />
+                <LinkPath Value="Plywood/3.0000/Deep engraving" />
+                <maxPower Value="100" />
+                <maxPower2 Value="20" />
+                <speed Value="112.50000000" />
+                <numPasses Value="3" />
+                <fgPathAlgorithm Value="CutGantry" />
+                <priority Value="0" />
+                <tabCount Value="1" />
+                <tabCountMax Value="1" />
+                <interval Value="0.1" />
+            </CutSetting>
+        </Entry>
+    </Material>
+</LightBurnLibrary>
