@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Waypoint · Island detail</title>
+<style>
+  body {max-width:1050px;margin:6vh auto;padding:0 4vw;font:16px/1.5 -apple-system,Arial,sans-serif;color:#233e37;--muted:#e8ece7;--foreground:#233e37}
+  h1 {font:32px Georgia,serif;margin-bottom:8px}
+  input {display:block;width:100%;accent-color:#245849}
+  figure {margin:0}
+</style>
+</head><body>
+<div id="waypoint-island-detail">
+  <style>
+    #waypoint-island-detail .samples { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:12px; margin:14px 0; }
+    #waypoint-island-detail figure { margin:0; }
+    #waypoint-island-detail svg { width:100%; display:block; margin-top:6px; color:var(--foreground); background:var(--muted); border-radius:6px; }
+    #waypoint-island-detail figcaption { font-weight:500; }
+    #waypoint-island-detail .detail-title { margin-bottom:16px; }
+    @media (max-width:525px) {
+      #waypoint-island-detail .samples { grid-template-columns:1fr 1fr; }
+      #waypoint-island-detail figure:first-child { grid-column:1 / 3; width:calc(50% - 6px); justify-self:center; }
+    }
+  </style>
+  <div class="detail-title">
+    <h1>Waypoint · Islands north of Australia</h1>
+    <div class="text-muted text-small">Magnified artwork and simulated scans at 0.10 mm spacing</div>
+  </div>
+  <div class="samples">
+    <figure>
+      <figcaption>Original artwork</figcaption>
+      <svg viewBox="304 352 240 152" role="img" aria-label="Original island chain with fine gaps and small islands between two larger land masses"><path fill="currentColor"/></svg>
+    </figure>
+    <figure>
+      <figcaption>50 mm badge</figcaption>
+      <svg viewBox="304 352 240 152" role="img" aria-label="Simulated scan rows across the islands at the 50 millimetre badge size"><path fill="currentColor"/></svg>
+    </figure>
+    <figure>
+      <figcaption>60 mm badge</figcaption>
+      <svg viewBox="304 352 240 152" role="img" aria-label="Simulated scan rows across the same islands with a 20 percent larger badge"><path fill="currentColor"/></svg>
+    </figure>
+  </div>
+  <label class="form-label" for="waypoint-row-offset">First scan row from the top of the map sample · <output class="tabular-nums" for="waypoint-row-offset" aria-live="polite">0.05 mm</output></label>
+  <input class="form-range" type="range" id="waypoint-row-offset" min="0" max="10" value="5" step="1">
+</div>
+<script>
+(() => {
+  const host = document.getElementById('waypoint-island-detail')
+  const [original, small, large] = host.querySelectorAll('path')
+  const slider = host.querySelector('input')
+  const output = host.querySelector('output')
+  const rows = [[304,11,329,13,365,20],[304,11,329,13,364,20],[304,11,329,13,363,20],[304,11,329,13,363,19],[304,11,329,13,362,19],[304,11,329,12,361,20],[304,11,329,12,361,20],[304,11,328,13,360,21],[304,11,328,13,359,22],[305,10,328,13,357,24],[305,11,328,13,353,28],[306,10,328,13,352,29],[306,11,328,13,352,30],[307,10,328,13,351,31],[304,2,309,9,328,13,351,31],[304,3,310,8,328,14,343,2,351,32],[304,5,312,7,328,19,350,33],[304,6,313,6,328,56],[304,15,328,57],[304,14,328,58],[304,11,328,58],[304,11,328,56],[304,12,328,55],[304,13,327,55],[304,13,327,54],[304,13,327,54],[304,13,327,54],[304,12,327,13,342,39,449,2],[304,12,327,13,342,39,447,8],[304,12,327,13,342,39,445,12],[304,13,327,13,343,37,442,16],[304,14,327,13,344,35,442,16],[304,15,327,13,345,33,443,15],[304,16,325,15,345,32,445,13],[304,16,323,16,345,31,446,12,472,4],[304,17,323,16,346,30,446,12,471,8],[304,35,346,29,446,12,470,11],[304,35,346,29,447,11,467,16],[305,34,346,29,451,8,466,20],[305,34,346,29,451,8,466,23],[306,33,346,29,448,12,465,26],[307,32,347,27,448,13,464,30],[307,32,354,20,449,47],[308,30,355,19,450,48],[309,29,356,2,363,11,450,50],[310,28,365,8,450,4,456,46],[310,28,366,5,451,2,457,47],[311,27,367,2,459,47],[312,26,460,48],[313,25,463,46],[314,23,465,45],[314,23,467,43],[315,22,469,41],[316,21,471,39],[317,20,472,39],[318,19,473,39],[319,18,474,41],[322,14,475,42],[323,13,475,43],[323,14,475,44],[323,15,348,3,476,42],[323,18,347,8,476,41],[322,20,346,17,477,39],[322,41,477,38],[322,37,476,40],[322,37,476,41],[322,38,475,42],[322,41,474,44],[321,14,344,24,474,27,507,12],[321,13,346,24,380,5,404,8,474,3,480,20,509,11],[321,13,349,23,375,13,403,9,474,2,483,16,511,9],[321,13,361,11,374,14,390,3,402,3,407,2,413,8,484,14,512,9],[321,13,368,3,374,13,391,2,412,9,484,14,512,9],[321,13,375,8,411,9,485,12,513,9],[320,13,410,8,486,10,513,12],[320,13,409,7,514,12],[320,13,408,7,515,12],[320,13,407,6,515,14],[320,13,406,6,516,15],[319,14,406,5,517,14],[319,13,406,2,520,11],[319,13,526,5],[319,13],[319,13],[318,13,491,2],[318,13,444,2,490,3],[318,13,437,4,444,4,490,3],[318,13,436,5,445,4,489,4],[318,13,437,3,445,6,489,4],[317,13,445,8,460,5,488,6],[317,13,439,27,488,6],[317,13,437,29,488,6],[317,13,436,30,488,7],[316,14,435,30,488,7],[316,13,435,30,487,8],[316,13,434,30,487,8],[316,13,434,29,486,9],[315,14,433,29,486,9],[315,13,432,30,486,9],[315,13,432,31,485,10],[315,13,416,5,431,32,485,10],[314,14,414,8,430,33,485,10],[314,13,413,10,430,30,485,12],[314,13,412,12,429,30,485,15],[314,13,410,15,428,31,485,16],[313,14,409,50,484,17],[313,14,408,51,484,18],[313,13,407,53,484,18],[313,13,407,54,484,18],[312,14,406,56,484,18],[312,13,406,58,483,18],[312,13,406,59,483,18],[312,13,401,65,482,19],[311,14,400,67,482,19],[311,13,400,69,474,1,481,20],[311,13,396,74,472,3,480,21],[310,14,395,79,480,22],[310,14,394,80,479,23],[310,13,394,80,478,24],[310,13,393,82,477,25],[309,14,393,109],[309,13,393,109],[309,13,393,109,543,1],[308,14,393,109,543,1],[308,14,393,109,543,1],[308,13,392,110,542,2],[308,13,390,113,542,2],[307,14,389,115,541,3],[307,13,388,117,541,3],[307,14,387,119,540,4],[306,23,385,122,539,5],[304,240],[304,240],[304,240],[304,240],[304,240],[304,240],[304,240],[304,240],[304,240],[304,240],[304,240],[304,240],[304,12,352,163,532,12],[304,11,352,162,532,12],[304,11,351,163,532,12],[304,10,350,165,531,13],[304,10,349,167,531,13],[304,10,349,167,530,14],[304,9,349,168,530,14],[304,9,349,168,529,15],[304,9,349,169,528,15],[304,8,348,170,528,15],[304,8,348,170,527,15],[304,7,347,171,527,14],[304,7,347,172,526,15],[304,7,347,173,525,15],[304,6,347,174,525,15],[304,6,347,174,524,15],[304,6,347,175,523,16],[304,5,347,191],[304,5,348,189],[304,4,348,189],[304,4,347,189],[304,4,344,192],[304,3,344,191],[304,3,344,190],[304,2,345,189],[304,2,345,188]]
+  function draw(path, pitch, phase) {
+    let d = ''
+    const start = Math.floor(352 / pitch) - 1
+    for (let i = start; i * pitch < 505 + pitch; i++) {
+      const y = (i + phase) * pitch
+      const row = rows[Math.floor(y) - 344] || []
+      for (let k = 0; k < row.length; k += 2) {
+        d += 'M' + row[k] + ' ' + (y - pitch/2).toFixed(4) + 'h' + row[k+1] + 'v' + pitch.toFixed(4) + 'h-' + row[k+1] + 'Z'
+      }
+    }
+    path.setAttribute('d', d)
+  }
+  draw(original, 1, 0.5)
+  function update() {
+    const offset = slider.valueAsNumber
+    output.textContent = (offset / 100).toFixed(2) + ' mm'
+    draw(small, 0.1 * 2031 / 50, offset / 10)
+    draw(large, 0.1 * 2031 / 60, offset / 10)
+  }
+  slider.addEventListener('input', update)
+  update()
+})()
+</script>
+</body></html>
